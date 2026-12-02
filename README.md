@@ -117,6 +117,8 @@ DuckDB 2.0.0 was released on 2026-10-21: see the [announcement blog post](https:
 
 - [Definite](https://www.definite.app/) - Definite pulls all your data into a single place for analytics and dashboards. No engineering or SQL required. Get a managed data warehouse (DuckDB), ELT, data modeling / transformations and BI in a single platform. ([pricing](https://www.definite.app/pricing))
 - [Basedash](https://www.basedash.com) - AI-native business intelligence platform that turns plain-English questions into SQL, charts and dashboards. Its managed warehouse runs on DuckDB, and MotherDuck can be connected as a data source. ([pricing](https://www.basedash.com/pricing))
+- [ATX AnalyticsTable](https://atxinstitute.com/products/analyticstable) - Self-hosted desktop and server based analytics engine powered by DuckDB, built for local 100M+ row queries, Git-versioned SQL pipelines, and air-gapped BI dashboards, AI asistent and formulas. MultiPlatform. ([pricing](https://atxinstitute.com/products/analyticstable/pricing))
+
 
 #### Open Core (Free & Open Source + Optional Paid/Hosted Tier)
 
