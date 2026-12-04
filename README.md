@@ -108,6 +108,7 @@ DuckDB 2.0.0 was released on 2026-10-21: see the [announcement blog post](https:
 - [PHP (PDO)](https://github.com/thomas-0816/pdo-duckdb-php)
 - [PHP (native extension)](https://github.com/martin-juul/php-duckdb) - Native PHP extension for DuckDB with a typed API, streaming results, and asynchronous queries.
 - [PHP (Quack Remote Protocol)](https://github.com/thomas-0816/duckdb-quack-protocol-php)
+- [Zig](https://github.com/guanchzhou/zig-duckdb) - Zig 0.17+ bindings for DuckDB 2.0+ with zero-copy columnar vectors, typed struct projection, a DataChunk appender, and SQL sandboxing.
 
 ## Tools Powered by DuckDB
 
