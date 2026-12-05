@@ -437,6 +437,8 @@ DuckDB 2.0.0 was released on 2026-10-21: see the [announcement blog post](https:
 - [QoreDB](https://github.com/QoreDB/QoreDB) - Open-core desktop SQL client built with Rust and Tauri that opens DuckDB files and MotherDuck databases and queries local CSV and Parquet files. Its paid tier uses DuckDB to join data across connections to other databases.
 - [QueryAST Lens](https://github.com/Hemlig371/queryast-lens) - Cross-platform SQL query workbench that queries DuckDB files and visualizes the parsed statement as an AST graph with dependency highlighting.
 
+- [Duckcat](https://github.com/mengdu/duckcat) - Open-source native desktop SQL client for DuckDB on macOS, Windows and Linux, with SQL completion, schema browsing, query history, and result inspection and export.
+
 ## Projects Powered by DuckDB
 
 - [NBA Monte Carlo](https://github.com/matsonj/nba-monte-carlo) - Monte Carlo simulation of the NBA season, leveraging Meltano, dbt, DuckDB and Evidence.
