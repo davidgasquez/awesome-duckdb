@@ -280,6 +280,7 @@ DuckDB 2.0.0 was released on 2026-10-21: see the [announcement blog post](https:
 #### Free (Proprietary / Source-Available)
 
 - [DQOps](https://dqops.com) - Data quality platform for data engineers, data quality teams and data operations. (Business Source License 1.1, source-available)
+- [DataSimula Fixture Studio](https://datasimula.com/fixture-studio/) - Browser-based synthetic fixture generator powered by DuckDB-Wasm and Pyodide. Imports SQL DDL or OpenAPI schemas and exports repeatable multi-table test datasets as DuckDB, Parquet, SQLite, CSV, or JSON locally without uploading data. (proprietary; free to use)
 
 ### File Viewers & Pivot Tables
 
