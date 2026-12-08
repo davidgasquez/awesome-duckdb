@@ -108,6 +108,7 @@ DuckDB 2.0.0 was released on 2026-10-21: see the [announcement blog post](https:
 - [PHP (PDO)](https://github.com/thomas-0816/pdo-duckdb-php)
 - [PHP (native extension)](https://github.com/martin-juul/php-duckdb) - Native PHP extension for DuckDB with a typed API, streaming results, and asynchronous queries.
 - [PHP (Quack Remote Protocol)](https://github.com/thomas-0816/duckdb-quack-protocol-php)
+- [Zig](https://github.com/guanchzhou/zig-duckdb) - Zig 0.17+ bindings for DuckDB 2.0+ with zero-copy columnar vectors, typed struct projection, a DataChunk appender, and SQL sandboxing.
 
 ## Tools Powered by DuckDB
 
@@ -117,6 +118,7 @@ DuckDB 2.0.0 was released on 2026-10-21: see the [announcement blog post](https:
 
 - [Definite](https://www.definite.app/) - Definite pulls all your data into a single place for analytics and dashboards. No engineering or SQL required. Get a managed data warehouse (DuckDB), ELT, data modeling / transformations and BI in a single platform. ([pricing](https://www.definite.app/pricing))
 - [Basedash](https://www.basedash.com) - AI-native business intelligence platform that turns plain-English questions into SQL, charts and dashboards. Its managed warehouse runs on DuckDB, and MotherDuck can be connected as a data source. ([pricing](https://www.basedash.com/pricing))
+- [reeqee](https://reeqee.de) - Ask questions about Excel, CSV and XRechnung files in German and see the SQL behind each result, executed in the browser with DuckDB-Wasm.
 
 #### Open Core (Free & Open Source + Optional Paid/Hosted Tier)
 
@@ -154,6 +156,7 @@ DuckDB 2.0.0 was released on 2026-10-21: see the [announcement blog post](https:
 - [Apple Embedding Atlas](https://apple.github.io/embedding-atlas/) - A tool that provides interactive visualizations for large embeddings. Uses DuckDB.
 - [Cloudspecs](https://cloudspecs.fyi/) - Live visualization tool that enables cloud system architects to answer specific instance selection questions, powered by DuckDB-Wasm.
 - [Dex](https://github.com/exmergo/dex) - Agent skills for profiling DuckDB databases, verifying joins, and mapping schemas through a read-only engine, with a seeded local DuckDB demo.
+- [Chaski](https://github.com/ubica-ecuador/chaski) - Grafana data source app that runs DuckDB-Wasm in the browser: a dashboard loads its data once, then its panels filter, group and join it locally, with Mosaic linked views.
 
 #### Free (Proprietary / Source-Available)
 
@@ -183,6 +186,8 @@ DuckDB 2.0.0 was released on 2026-10-21: see the [announcement blog post](https:
 - [Renart](https://getrenart.com/) - Local-first open source data platform for SQL and Python pipelines, notebooks and dashboards, with DuckDB support and declarative workflow definitions in Git.
 - [Ternlux](https://github.com/Ternlux/ternlux) - Open-source desktop app for ETL and data analysis. Joins databases, files and APIs in one step, running the join locally in DuckDB or pushing it down to the source database. An AI assistant drafts the plan and SQL for review before anything runs, using your own API key or a local model.
 - [OndatraSQL](https://github.com/ondatra-labs/ondatrasql) - Data pipeline runtime in a single binary: SQL models run on DuckDB, with DuckLake as the catalog for snapshots, change detection and time travel. API ingestion is written in Starlark and can be recorded and replayed offline for tests. (AGPL-3.0)
+- [stripe-to-aws-s3-iceberg](https://github.com/InflexTrace/stripe-to-aws-s3-iceberg) - Syncs Stripe subscriptions into Apache Iceberg tables on Amazon S3 Tables. AWS Lambda functions use DuckDB's `iceberg` extension to upsert with `MERGE INTO`.
+- [Duckpad](https://github.com/hugues31/duckpad) - Self-hosted web app for building data pipelines on a canvas, where each step is a DuckDB SQL query or a Python class working on DuckDB relations. Shows the result of every step, traces a result cell back to the source rows behind it, and versions projects as Git repositories.
 
 #### Free (Proprietary / Source-Available)
 
@@ -198,6 +203,7 @@ DuckDB 2.0.0 was released on 2026-10-21: see the [announcement blog post](https:
 - [Varan](https://varan.cloud) - Desktop SQL client that runs one query across PostgreSQL, MySQL, DuckDB and CSV/Excel files, allowing multi-source JOINs and data versioning powered by a local-first DuckDB engine. ([pricing](https://varan.cloud/pricing))
 - [Altertable](https://altertable.ai/) - A DuckDB-powered context lakehouse combining real-time ingestion, federated SQL, and governed data access for analytics, applications, and AI agents. ([pricing](https://altertable.ai/pricing))
 - [Thunderduck](https://thunderduck.ai/) - Managed or self-hosted data warehouse built on DuckDB. It federates Postgres, MySQL, BigQuery, Iceberg and Parquet/CSV/Excel sources without copying data, and runs every query in its own isolated, right-sized engine. ([pricing](https://thunderduck.ai/pricing))
+- [Databasin](https://www.databasin.ai/) - Data and AI platform built around an Apache Iceberg lakehouse. DuckDB is one of its native SQL engines, next to Trino and a Spark-compatible engine, and runs read-only, single-node queries on the same lakehouse tables for small-to-medium data and quick prototyping. ([docs](https://www.databasin.ai/docs/lakehouse/multi-engine/))
 
 #### Open Core (Free & Open Source + Optional Paid/Hosted Tier)
 
@@ -256,6 +262,8 @@ DuckDB 2.0.0 was released on 2026-10-21: see the [announcement blog post](https:
 - [Kepler.gl](https://kepler.gl/) - Kepler.gl is a powerful open-source geospatial analysis tool for large-scale data sets, now embeds duckdb wasm to create geospatial layers.
 - [Whereabouts](https://github.com/ajl2718/whereabouts) - Fast, accurate, open-source geocoding in Python, using DuckDB.
 - [duck soup](https://github.com/henrik716/duck-soup) - Config-driven geospatial ETL: a YAML pipeline (or visual web editor) of sources, spatial/attribute joins, geoprocessing and field mapping compiles to a chain of DuckDB spatial SQL views and writes GeoPackage or GeoParquet. Reads GeoJSON, Shapefile, FileGDB, WFS, OGC API Features, ArcGIS REST, Parquet, PostgreSQL and more.
+- [open-business-finder](https://github.com/Pinlyx/open-business-finder) - Command-line tool that queries Overture Maps places in place with DuckDB to list local businesses by country, region, district and category, with no API key.
+- [Pacha](https://github.com/ubica-ecuador/pacha) - Docker Compose stack for spatio-temporal Grafana dashboards, with DuckDB and its spatial extension as a server-side Grafana data source and DuckDB-Wasm in the browser, kepler.gl map panels and TiTiler for GeoParquet, COG and Zarr. ([live gallery](https://pacha.ubica.dev))
 
 ### Observability, Logs & Security
 
@@ -280,6 +288,7 @@ DuckDB 2.0.0 was released on 2026-10-21: see the [announcement blog post](https:
 #### Free (Proprietary / Source-Available)
 
 - [DQOps](https://dqops.com) - Data quality platform for data engineers, data quality teams and data operations. (Business Source License 1.1, source-available)
+- [DataSimula Fixture Studio](https://datasimula.com/fixture-studio/) - Browser-based synthetic fixture generator powered by DuckDB-Wasm and Pyodide. Imports SQL DDL or OpenAPI schemas and exports repeatable multi-table test datasets as DuckDB, Parquet, SQLite, CSV, or JSON locally without uploading data. (proprietary; free to use)
 
 ### File Viewers & Pivot Tables
 
@@ -331,6 +340,7 @@ DuckDB 2.0.0 was released on 2026-10-21: see the [announcement blog post](https:
 - [Pondview](https://github.com/paulmupeters/pondview-bi) - Open-source, DuckDB-powered BI workspace for AI-assisted analysis, SQL, charts, and dashboards.
 - [Varan](https://varan.cloud) - Desktop SQL client that runs one query across PostgreSQL, MySQL, DuckDB and CSV/Excel files, allowing multi-source JOINs and data versioning powered by a local-first DuckDB engine.
 - [Totsum Data Explorer](https://www.totsum.app) - Desktop app (Windows, macOS) for a first look at CSV, Excel, JSON and Parquet files: plain-language questions are turned into DuckDB SQL by a language model that runs on the user's own machine. Can work on a computer with no network connection.
+- [World Cup Scoreline Explorer](https://jacobiusmakes.github.io/parlayapi-notebooks/world-cup-scorelines-duckdb/) - Compare regulation scores across five tournaments by querying match-level Parquet in the browser with DuckDB-Wasm.
 
 #### Free (Proprietary / Source-Available)
 
@@ -368,7 +378,7 @@ DuckDB 2.0.0 was released on 2026-10-21: see the [announcement blog post](https:
 - [Vane](https://github.com/AstroVela/vane) - A multimodal-native engine for AI workloads, built on a DuckDB fork with Python and SQL interfaces.
 - [ds-agent-playbook](https://github.com/udbhav-shrinet/ds-agent-playbook) - Autonomous, zero-bloat recipes for Data Science pipelines: automated EDA, deterministic data cleansing, and feature hypothesis synthesis powered by Polars & DuckDB.
 - [SQLProvider](https://github.com/fsprojects/SQLProvider) - F# type provider for SQL databases with a DuckDB provider (SQLProvider.DuckDb): typed LINQ queries and CRUD over the database schema.
-- [AVA](https://github.com/antvis/AVA) - A TypeScript framework for natural-language data analysis and visualization, using DuckDB for SQL execution and data profiling in Node.js.
+- [AVA](https://github.com/antvis/AVA) - A TypeScript framework for AI data analysis with DuckDB queries across files and databases, reusable metric definitions, and interactive reports that include the executed SQL and results.
 
 ## DuckDB Clients and UIs
 
@@ -397,6 +407,7 @@ DuckDB 2.0.0 was released on 2026-10-21: see the [announcement blog post](https:
 - [DBConvert Parquet Viewer](https://streams.dbconvert.com/parquet-viewer) - Browser-based Parquet viewer on DuckDB-Wasm. Reads the schema, row groups, compression codecs and column statistics, runs read-only SQL over the file and exports results as CSV. A [JSONL/NDJSON viewer](https://streams.dbconvert.com/jsonl-viewer) uses the same engine. Files are opened through a browser file handle and are not uploaded.
 - [Parquetly](https://www.parquetly.com) - Browser-based Parquet viewer on DuckDB-Wasm. Shows the schema, row groups and column chunk statistics, runs SQL over the file, and exports to CSV or JSON. Files are read locally and are not uploaded.
 - [NoDOM](https://github.com/osullivj/nodom) - Open-source C++ framework for browser apps that uses DuckDB-Wasm to run SQL for its chart and table widgets.
+- [Blinkql](https://blinkql.karthik.nz) - Open-source SQL workbench on DuckDB-Wasm for CSV, TSV, Excel, Parquet, JSON, DuckDB and SQLite files, running fully in the browser.
 
 ## SQL Clients and IDE that Support DuckDB
 
@@ -436,6 +447,8 @@ DuckDB 2.0.0 was released on 2026-10-21: see the [announcement blog post](https:
 - [aantje](https://aantje.dev/) - Free, open-source (MIT) VS Code extension for exploring DuckLake catalogs backed by DuckDB, SQLite or PostgreSQL: browse schemas, tables and snapshots, run SQL with IntelliSense, and monitor table health, storage and growth.
 - [QoreDB](https://github.com/QoreDB/QoreDB) - Open-core desktop SQL client built with Rust and Tauri that opens DuckDB files and MotherDuck databases and queries local CSV and Parquet files. Its paid tier uses DuckDB to join data across connections to other databases.
 - [QueryAST Lens](https://github.com/Hemlig371/queryast-lens) - Cross-platform SQL query workbench that queries DuckDB files and visualizes the parsed statement as an AST graph with dependency highlighting.
+- [TauSQL](https://tauleap.com/product/tausql/) - Desktop app for macOS (Apple Silicon) that imports CSV, TSV and Parquet files into a local DuckDB file and runs SQL on them, with result export to CSV/TSV/Parquet and remote connections to Quack and DuckLake. (proprietary; free core, paid Pro)
+- [tablex](https://github.com/tablex-org/tablex) - Open-source (AGPL-3.0) native desktop database client written in Rust. DuckDB is a driver plugin installed from the app: open `.duckdb` files or an in-memory database, and open CSV, TSV, JSON, NDJSON and Parquet files as tables through DuckDB. It also supports PostgreSQL, MySQL, SQLite, MongoDB, Redis, ClickHouse and others.
 
 ## Projects Powered by DuckDB
 
