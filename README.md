@@ -409,6 +409,7 @@ DuckDB 2.0.0 was released on 2026-10-21: see the [announcement blog post](https:
 - [Parquetly](https://www.parquetly.com) - Browser-based Parquet viewer on DuckDB-Wasm. Shows the schema, row groups and column chunk statistics, runs SQL over the file, and exports to CSV or JSON. Files are read locally and are not uploaded.
 - [NoDOM](https://github.com/osullivj/nodom) - Open-source C++ framework for browser apps that uses DuckDB-Wasm to run SQL for its chart and table widgets.
 - [Blinkql](https://blinkql.karthik.nz) - Open-source SQL workbench on DuckDB-Wasm for CSV, TSV, Excel, Parquet, JSON, DuckDB and SQLite files, running fully in the browser.
+- [DevTransform CSV SQL Studio](https://devtransform.pages.dev/convert/large-csv-sql-studio/) - Browser-based DuckDB-Wasm workbench for querying local CSV, Excel (.xlsx), TSV, and Parquet files with zero server uploads.
 
 ## SQL Clients and IDE that Support DuckDB
 
