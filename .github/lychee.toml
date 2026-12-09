@@ -2,6 +2,9 @@ no_progress = true
 max_retries = 3
 retry_wait_time = 2
 
+# Slow or flaky hosts still show up in the report, but timeouts do not fail the run.
+accept_timeouts = true
+
 # These sites reject automated link checks even though the pages are available.
 exclude = [
   '^https://harlequin\.sh',
@@ -14,4 +17,5 @@ exclude = [
   '^https://communities\.sas\.com',
   '^https://www\.packtpub\.com',
   '^https://www\.transfermarkt\.co\.uk',
+  '^https://hex\.tech',
 ]
