@@ -241,6 +241,7 @@ DuckDB 2.0.0 was released on 2026-10-21: see the [announcement blog post](https:
 - [schemagate](https://github.com/ashishsinha1602/schemagate) - Python library and MCP server for text-to-SQL agents that gives the model only the tables a question needs and the caller may read. Reflects a DuckDB file through duckdb-engine.
 - [sqrail](https://github.com/yhay81/sqrail) - Single-binary C++20 CLI around embedded DuckDB that runs one read-only SQL query over explicitly bound CSV, TSV, JSON, JSONL, and Parquet files with resource limits, streaming JSONL or atomic file output, and a 195-word contract for coding agents. MIT.
 - [fons](https://github.com/KooEric/fons) - Single Go binary with DuckDB embedded that registers files and databases as sources and joins them in one SQL query, with a read-only MCP server for AI agents. (Apache-2.0)
+- [bitemporal-open-feeds](https://github.com/datagoosedev/bitemporal-open-feeds) - Declarative ingestion engine for public point-in-time Parquet feeds (SEC EDGAR, CFTC, US Treasury, BLS, FINRA, FDA) with a DuckDB-backed Python client (`bitemporal-dev`) for `as_of` queries. (MIT)
 
 ### Product, Web & Application Analytics
 
