@@ -384,6 +384,7 @@ DuckDB 2.0.0 was released on 2026-10-21: see the [announcement blog post](https:
 - [ds-agent-playbook](https://github.com/udbhav-shrinet/ds-agent-playbook) - Autonomous, zero-bloat recipes for Data Science pipelines: automated EDA, deterministic data cleansing, and feature hypothesis synthesis powered by Polars & DuckDB.
 - [SQLProvider](https://github.com/fsprojects/SQLProvider) - F# type provider for SQL databases with a DuckDB provider (SQLProvider.DuckDb): typed LINQ queries and CRUD over the database schema.
 - [AVA](https://github.com/antvis/AVA) - A TypeScript framework for AI data analysis with DuckDB queries across files and databases, reusable metric definitions, and interactive reports that include the executed SQL and results.
+- [AlphaKiln](https://github.com/GSX-Eis/alphakiln) - A Python quantitative factor research harness that keeps validated market bars and evaluation results in local DuckDB databases and reads Parquet factor values through DuckDB views, with a CLI and a stdio MCP server.
 
 ## DuckDB Clients and UIs
 
