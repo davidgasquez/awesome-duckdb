@@ -593,6 +593,7 @@ Community-contributed DuckDB extensions, which can be installed via `INSTALL ⟨
 - [`dash`](https://github.com/gropaul/dash) - Fully local data canvas and dashboarding app within DuckDB.
 - [`datasketches`](https://query.farm/products/extensions/datasketches/) - Approximate distinct counts, quantiles and frequent items using Apache DataSketches.
 - [`duckherder`](https://github.com/dentiny/duckdb-distributed-execution) - Distributed execution for DuckDB queries.
+- [`duckir`](https://github.com/cwida/DuckIR) - Vector similarity search with SQL filters for datasets larger than memory.
 - [`duckpgq`](https://github.com/cwida/duckpgq-extension) - Add supports for SQL/PGQ (Property Graph Queries) introduced in the SQL:2023 standard.
 - [`elasticsearch`](https://github.com/tlinhart/duckdb-elasticsearch) - Query Elasticsearch indices directly using SQL.
 - [`evalexpr_rhai`](https://query.farm/products/extensions/evalexpr_rhai/) - Evaluates the [Rhai](https://rhai.rs) scripting language as part of SQL.
