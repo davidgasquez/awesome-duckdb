@@ -549,6 +549,7 @@ DuckDB 2.0.0 was released on 2026-10-21: see the [announcement blog post](https:
 - [GizmoData Cloud](https://gizmodata.com/cloud) - Managed Hardcharger (DuckDB) and GizmoSQL servers on AWS, Google Cloud or Azure. Create DuckLake catalogs or connect an existing Apache Iceberg REST catalog (such as Apache Polaris or Lakekeeper), and mount them on any number of clusters.
 - [Quack on Demand](https://github.com/starlake-ai/qod) - Multi-tenant gateway serving DuckDB and DuckLake over Arrow Flight SQL and DuckDB's native Quack protocol, with pluggable authentication (DB/JWT/OIDC), table-, row- and column-level security, and read/write-aware routing across pools of DuckDB nodes.
 - [ducktape](https://github.com/artie-labs/ducktape) - Lightweight REST API for DuckDB with HTTP/2 streaming support.
+- [Limnos](https://github.com/naaico-tech/limnos) - Self-hosted lakehouse that runs DuckDB with DuckLake behind an Arrow Flight SQL gateway, with per-user table grants, scheduled dbt runs and an admin panel.
 
 ## Extensions
 
