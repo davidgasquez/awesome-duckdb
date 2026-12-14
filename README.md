@@ -462,6 +462,7 @@ DuckDB 2.0.0 was released on 2026-10-21: see the [announcement blog post](https:
 - [tablex](https://github.com/tablex-org/tablex) - Open-source (AGPL-3.0) native desktop database client written in Rust. DuckDB is a driver plugin installed from the app: open `.duckdb` files or an in-memory database, and open CSV, TSV, JSON, NDJSON and Parquet files as tables through DuckDB. It also supports PostgreSQL, MySQL, SQLite, MongoDB, Redis, ClickHouse and others.
 - [Duckcat](https://github.com/mengdu/duckcat) - Open-source native desktop SQL client for DuckDB on macOS, Windows and Linux, with SQL completion, schema browsing, query history, and result inspection and export.
 - [Datapuddle](https://datapuddle.app) - Paid native macOS app (Apple silicon) with DuckDB built in. Opens Parquet, CSV, JSON, `.duckdb` and spatial files (GeoJSON, GeoPackage, Shapefile, FlatGeobuf) and queries them in place, with column profiles in each header, `EXPLAIN ANALYZE` plans as a tree or waterfall, and Postgres, SQLite, MotherDuck and S3 connections.
+- [Gadwal](https://gadwal.dev/) - Native macOS SQL client that opens DuckDB databases and queries local Parquet files as DuckDB views. Commercial with a free tier.
 
 ## Projects Powered by DuckDB
 
