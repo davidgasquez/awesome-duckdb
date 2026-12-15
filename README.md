@@ -528,6 +528,7 @@ DuckDB 2.0.0 was released on 2026-10-21: see the [announcement blog post](https:
 - [Scherlok](https://github.com/rbmuller/scherlok) - Data quality monitoring CLI that profiles tables and detects anomalies (volume, freshness, schema drift, NULL rates, distributions) without configuration; DuckDB is one of its connectors and backs its built-in demo.
 - [Filament MotherDuck sink](https://github.com/galaxy-io/filament/blob/main/docs/pages/connectors/sinks/motherduck.mdx) - Load data from databases and SaaS APIs to MotherDuck with Filament, using full, incremental or CDC replication. Writes through DuckDB's native MotherDuck extension and appender.
 - [semlayer](https://github.com/semlayer-dev/semlayer) - Infers a semantic layer (join keys, measures, required filters) from a DuckDB file with `semlayer infer duckdb:<file>` and serves it to AI agents over MCP. Also reads Snowflake, BigQuery and PostgreSQL.
+- [Infino](https://github.com/infino-ai/infino) - Embedded BM25, vector and SQL search library that stores each table as standard Parquet with the search index inside the file, so DuckDB can query the same files with `read_parquet` and no export step ([guide](https://infino.ai/docs/guides/parquet-interop)). (Apache-2.0)
 
 ## Client-Server Setups
 
