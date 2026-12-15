@@ -684,6 +684,7 @@ Community-contributed DuckDB extensions, which can be installed via `INSTALL ⟨
 - [The Work Gym SQL practice](https://theworkgym.com/sql/) - Checked SQL exercises that run on DuckDB-WASM in the browser, from SELECT and joins to window functions; first unit free.
 - [QueryCase](https://querycase.com) - SQL course taught through detective cases, with each query run and checked on DuckDB-WASM in the browser, plus a sandbox for querying your own CSV files. First rank free.
 - [SQL Dojo](https://sqldojo.dev/) - Interactive SQL practice site that runs DuckDB-WASM in the browser, with exercises on real datasets from the first SELECT to window functions; first belt free.
+- [Keep Access export identifiers and empty notes intact in DuckDB](https://github.com/israeldi/flamingo-api-examples/blob/main/access-export-formats/duckdb.md) - A reproducible CSV import comparing DuckDB’s defaults with explicit text identifiers, fixed decimals, and quoted empty fields.
 
 ## Media
 
