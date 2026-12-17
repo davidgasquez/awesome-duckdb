@@ -152,6 +152,7 @@ DuckDB 2.0.0 was released on 2026-10-21: see the [announcement blog post](https:
 - [Latitude](https://latitude.so) - Latitude uses DuckDB to power data snapshots. Drop a CSV file and query it with SQL at the speed of light. ([paid cloud](https://latitude.so/pricing))
 - [Kavla](https://github.com/aleda145/kavla) - Infinite canvas for exploratory data analysis. Real time collaboration in the cloud version [kavla.dev](https://kavla.dev)
 - [LightlyStudio](https://github.com/lightly-ai/lightly-studio) - Computer vision dataset explorer that uses a local DuckDB file as its default database. ([LightlyStudio Enterprise](https://docs.lightly.ai/studio/enterprise/))
+- [frds](https://frds.io/) - Desktop research workspace that uses DuckDB to query and join Stata, SAS, SPSS, Excel, CSV and Parquet files. MIT-licensed Lite edition with optional paid Pro features.
 
 #### Free & Open Source
 
