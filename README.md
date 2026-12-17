@@ -159,6 +159,7 @@ DuckDB 2.0.0 was released on 2026-10-21: see the [announcement blog post](https:
 - [Cloudspecs](https://cloudspecs.fyi/) - Live visualization tool that enables cloud system architects to answer specific instance selection questions, powered by DuckDB-Wasm.
 - [Dex](https://github.com/exmergo/dex) - Agent skills for profiling DuckDB databases, verifying joins, and mapping schemas through a read-only engine, with a seeded local DuckDB demo.
 - [Chaski](https://github.com/ubica-ecuador/chaski) - Grafana data source app that runs DuckDB-Wasm in the browser: a dashboard loads its data once, then its panels filter, group and join it locally, with Mosaic linked views.
+- [Sive Desktop](https://github.com/antvis/Sive) - Desktop app that uses DuckDB to join data from files and databases locally. Users can ask questions in natural language, inspect the generated SQL, and visualize the results.
 - [IceGraph](https://github.com/YanivZalach/IceGraph) - Read-only Apache Iceberg debugger that shows table metadata, snapshots, manifests, and data and delete files as an interactive graph. It can read tables through a DuckDB server over the Quack protocol, as well as through Spark Connect or PyIceberg.
 
 #### Free (Proprietary / Source-Available)
@@ -529,6 +530,7 @@ DuckDB 2.0.0 was released on 2026-10-21: see the [announcement blog post](https:
 - [Scherlok](https://github.com/rbmuller/scherlok) - Data quality monitoring CLI that profiles tables and detects anomalies (volume, freshness, schema drift, NULL rates, distributions) without configuration; DuckDB is one of its connectors and backs its built-in demo.
 - [Filament MotherDuck sink](https://github.com/galaxy-io/filament/blob/main/docs/pages/connectors/sinks/motherduck.mdx) - Load data from databases and SaaS APIs to MotherDuck with Filament, using full, incremental or CDC replication. Writes through DuckDB's native MotherDuck extension and appender.
 - [semlayer](https://github.com/semlayer-dev/semlayer) - Infers a semantic layer (join keys, measures, required filters) from a DuckDB file with `semlayer infer duckdb:<file>` and serves it to AI agents over MCP. Also reads Snowflake, BigQuery and PostgreSQL.
+- [Infino](https://github.com/infino-ai/infino) - Embedded BM25, vector and SQL search library that stores each table as standard Parquet with the search index inside the file, so DuckDB can query the same files with `read_parquet` and no export step ([guide](https://infino.ai/docs/guides/parquet-interop)). (Apache-2.0)
 
 ## Client-Server Setups
 
@@ -685,6 +687,7 @@ Community-contributed DuckDB extensions, which can be installed via `INSTALL ⟨
 - [The Work Gym SQL practice](https://theworkgym.com/sql/) - Checked SQL exercises that run on DuckDB-WASM in the browser, from SELECT and joins to window functions; first unit free.
 - [QueryCase](https://querycase.com) - SQL course taught through detective cases, with each query run and checked on DuckDB-WASM in the browser, plus a sandbox for querying your own CSV files. First rank free.
 - [SQL Dojo](https://sqldojo.dev/) - Interactive SQL practice site that runs DuckDB-WASM in the browser, with exercises on real datasets from the first SELECT to window functions; first belt free.
+- [Checking date coverage in Azure bills with DuckDB](https://github.com/bgwinanature/azure-bill-check/blob/5d1a29d343c6427582a05d633a22fa2ba4a51983/COVERAGE.md) - Use a left join, distinct dates and filtered aggregates to distinguish missing usage from a recorded zero, first in memory and then on a public CSV.
 
 ## Media
 
@@ -743,6 +746,7 @@ Community-contributed DuckDB extensions, which can be installed via `INSTALL ⟨
 - [DuckDB Explained: When a Database on Your Laptop Beats SQLite, Polars and BigQuery](https://www.alekseialeinikov.com/en/blog/topics/data/duckdb-explained-vs-sqlite-polars-bigquery) - Reproducible benchmark of DuckDB against SQLite, pandas and Polars on 11.2 million NYC taxi trips, where it replaces a warehouse and where it does not, with notes on DuckDB 2.0.
 - [Five DuckDB recipes for market data CSV exports](https://sifting.io/blog/duckdb-market-data-csv-five-sql-recipes) - DuckDB 1.x SQL examples using a synthetic CSV to check coverage and timestamp gaps, build UTC daily bars, and calculate close returns and rolling means.
 - [DuckDB 2.0: "Relations no longer have fetchone()" and the other errors, with fixes](https://cybernative.ai/guides/duckdb-2-0-relations-no-longer-have-fetchone/) - Python errors DuckDB 2.0.0 prints for calls removed from relations and `execute()` results, replacements run on 1.4.5, 1.5.6 and 2.0.0, and whether dlt, ibis, narwhals, sqlglot and marimo have a release that fixes those calls (source read).
+- [An AI agent proposes, a person merges: a data fix with QoD](https://blog.starlake.ai/agent-writes-on-a-branch) - An agent works through MCP on a DuckLake lakehouse queried by DuckDB nodes. The server refuses its writes on main, so it fixes a table on a zero-copy branch, and a person reviews a cell-level conflict and merges. Includes an Apache-2.0 runnable demo.
 
 ### Books
 
