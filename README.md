@@ -160,7 +160,6 @@ DuckDB 2.0.0 was released on 2026-10-21: see the [announcement blog post](https:
 - [Dex](https://github.com/exmergo/dex) - Agent skills for profiling DuckDB databases, verifying joins, and mapping schemas through a read-only engine, with a seeded local DuckDB demo.
 - [Chaski](https://github.com/ubica-ecuador/chaski) - Grafana data source app that runs DuckDB-Wasm in the browser: a dashboard loads its data once, then its panels filter, group and join it locally, with Mosaic linked views.
 - [Sive Desktop](https://github.com/antvis/Sive) - Desktop app that uses DuckDB to join data from files and databases locally. Users can ask questions in natural language, inspect the generated SQL, and visualize the results.
-- [omni-sql](https://github.com/cccadet/omni-sql) - Desktop SQL IDE that imports query results from PostgreSQL, MySQL, SQL Server, Oracle and MongoDB into embedded DuckDB and joins them with local CSV and Parquet files. MIT.
 
 #### Free (Proprietary / Source-Available)
 
@@ -464,6 +463,7 @@ DuckDB 2.0.0 was released on 2026-10-21: see the [announcement blog post](https:
 - [Duckcat](https://github.com/mengdu/duckcat) - Open-source native desktop SQL client for DuckDB on macOS, Windows and Linux, with SQL completion, schema browsing, query history, and result inspection and export.
 - [Datapuddle](https://datapuddle.app) - Paid native macOS app (Apple silicon) with DuckDB built in. Opens Parquet, CSV, JSON, `.duckdb` and spatial files (GeoJSON, GeoPackage, Shapefile, FlatGeobuf) and queries them in place, with column profiles in each header, `EXPLAIN ANALYZE` plans as a tree or waterfall, and Postgres, SQLite, MotherDuck and S3 connections.
 - [Gadwal](https://gadwal.dev/) - Native macOS SQL client that opens DuckDB databases and queries local Parquet files as DuckDB views. Commercial with a free tier.
+- [omni-sql](https://github.com/cccadet/omni-sql) - Desktop SQL IDE that imports query results from PostgreSQL, MySQL, SQL Server, Oracle and MongoDB into embedded DuckDB and joins them with local CSV and Parquet files. MIT.
 
 ## Projects Powered by DuckDB
 
