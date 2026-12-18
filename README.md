@@ -287,6 +287,10 @@ DuckDB 2.0.0 was released on 2026-10-21: see the [announcement blog post](https:
 
 ### Data Quality & Governance
 
+#### Commercial
+
+- [CAT by justcat.it](https://justcat.it) - Data quality toolkit for data teams: shared tests for databases, BI models and files, run from a desktop app, the command line or a pipeline. Tests DuckDB databases, and loads Excel and CSV files into in-memory DuckDB so their tests are written in DuckDB SQL. ([plans](https://docs.justcat.it/compare-plans/))
+  
 #### Free & Open Source
 
 - [DataCharter](https://github.com/datacharter/datacharter) - Local, contract-governed data explorer. Federates files and databases (Postgres, Snowflake, BigQuery, Excel, and more) through DuckDB — SQL editor, charts, profiling — then hands AI agents a PII-masked, read-only query surface over MCP. Apache-2.0.
