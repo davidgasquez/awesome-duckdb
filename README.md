@@ -195,6 +195,7 @@ DuckDB 2.0.0 was released on 2026-10-21: see the [announcement blog post](https:
 - [stripe-to-aws-s3-iceberg](https://github.com/InflexTrace/stripe-to-aws-s3-iceberg) - Syncs Stripe subscriptions into Apache Iceberg tables on Amazon S3 Tables. AWS Lambda functions use DuckDB's `iceberg` extension to upsert with `MERGE INTO`.
 - [Duckpad](https://github.com/hugues31/duckpad) - Self-hosted web app for building data pipelines on a canvas, where each step is a DuckDB SQL query or a Python class working on DuckDB relations. Shows the result of every step, traces a result cell back to the source rows behind it, and versions projects as Git repositories.
 - [DE Arsenal](https://github.com/KooEric/de-arsenal) - YAML data pipelines on one machine that ingest files, APIs and databases into Parquet and transform them with DuckDB. (Apache-2.0)
+- [PhotonData](https://github.com/photon-research/photondata) - Python toolkit for collecting and normalizing historical market data. Stores bars in local Parquet files and uses DuckDB to query the store and check data coverage.
 
 #### Free (Proprietary / Source-Available)
 
