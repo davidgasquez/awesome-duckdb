@@ -127,6 +127,7 @@ DuckDB 2.0.0 was released on 2026-10-21: see the [announcement blog post](https:
 - [Evidence](https://evidence.dev) - Generate reports using SQL and markdown. The DuckDB connector allows querying across DuckDB, CSV, Parquet and JSON. ([Evidence Cloud](https://evidence.studio/pricing))
 - [Rill Data](https://github.com/rilldata/rill) - Tool for effortlessly transforming data sets into powerful, opinionated dashboards using SQL. ([Rill Cloud](https://www.rilldata.com/pricing))
 - [Shaper](https://github.com/taleshape-com/shaper) - Open-source SQL-driven data dashboards, powering Taleshape, built on DuckDB. ([managed hosting](https://taleshape.com/plans-and-pricing))
+- [dbt Charts](https://github.com/dbt-labs/dbt-charts) - Dashboards as code: each board is one YAML file of SQL, charts and layout, versioned in Git. Queries DuckDB databases and CSV or Parquet files directly. ([dbtCharts.com](https://dbtcharts.com/pricing/))
 
 #### Free & Open Source
 
