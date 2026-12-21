@@ -475,6 +475,7 @@ DuckDB 2.0.0 was released on 2026-10-21: see the [announcement blog post](https:
 - [Gadwal](https://gadwal.dev/) - Native macOS SQL client that opens DuckDB databases and queries local Parquet files as DuckDB views. Commercial with a free tier.
 - [omni-sql](https://github.com/cccadet/omni-sql) - Desktop SQL IDE that imports query results from PostgreSQL, MySQL, SQL Server, Oracle and MongoDB into embedded DuckDB and joins them with local CSV and Parquet files. MIT.
 - [VisiData](https://github.com/saulpw/visidata) - Terminal spreadsheet multitool for exploring and arranging data, with a native DuckDB loader.
+- [Tabletist](https://github.com/igor-alexandrov/tabletist) - Free, open-source (MIT) native desktop database client written in Rust, for Linux, macOS and Windows. Opens DuckDB database files and CSV, Parquet, JSON and Excel files as tables through DuckDB, and can join them with live PostgreSQL, MySQL and SQLite tables.
 
 ## Projects Powered by DuckDB
 
