@@ -123,7 +123,7 @@ DuckDB 2.0.0 was released on 2026-10-21: see the [announcement blog post](https:
 - [Databrain](https://www.usedatabrain.com/) - Embedded dashboards for SaaS applications. Uses DuckDB to query CSV files and Amazon S3 data. ([pricing](https://www.usedatabrain.com/pricing))
 
 #### Open Core (Free & Open Source + Optional Paid/Hosted Tier)
- 
+
 - [Evidence](https://evidence.dev) - Generate reports using SQL and markdown. The DuckDB connector allows querying across DuckDB, CSV, Parquet and JSON. ([Evidence Cloud](https://evidence.studio/pricing))
 - [Rill Data](https://github.com/rilldata/rill) - Tool for effortlessly transforming data sets into powerful, opinionated dashboards using SQL. ([Rill Cloud](https://www.rilldata.com/pricing))
 - [Shaper](https://github.com/taleshape-com/shaper) - Open-source SQL-driven data dashboards, powering Taleshape, built on DuckDB. ([managed hosting](https://taleshape.com/plans-and-pricing))
