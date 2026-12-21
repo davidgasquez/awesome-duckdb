@@ -120,6 +120,7 @@ DuckDB 2.0.0 was released on 2026-10-21: see the [announcement blog post](https:
 - [Basedash](https://www.basedash.com) - AI-native business intelligence platform that turns plain-English questions into SQL, charts and dashboards. Its managed warehouse runs on DuckDB, and MotherDuck can be connected as a data source. ([pricing](https://www.basedash.com/pricing))
 - [reeqee](https://reeqee.de) - Ask questions about Excel, CSV and XRechnung files in German and see the SQL behind each result, executed in the browser with DuckDB-Wasm.
 - [ATX AnalyticsTable](https://atxinstitute.com/products/analyticstable) - Interactive data table and dashboard tool powered by DuckDB for fast local SQL analytics and AI assistant-guided exploration. ([pricing](https://atxinstitute.com/products/analyticstable/pricing))
+- [Databrain](https://www.usedatabrain.com/) - Embedded dashboards for SaaS applications. Uses DuckDB to query CSV files and Amazon S3 data. ([pricing](https://www.usedatabrain.com/pricing))
 
 #### Open Core (Free & Open Source + Optional Paid/Hosted Tier)
 
@@ -162,6 +163,7 @@ DuckDB 2.0.0 was released on 2026-10-21: see the [announcement blog post](https:
 - [Chaski](https://github.com/ubica-ecuador/chaski) - Grafana data source app that runs DuckDB-Wasm in the browser: a dashboard loads its data once, then its panels filter, group and join it locally, with Mosaic linked views.
 - [Sive Desktop](https://github.com/antvis/Sive) - Desktop app that uses DuckDB to join data from files and databases locally. Users can ask questions in natural language, inspect the generated SQL, and visualize the results.
 - [IceGraph](https://github.com/YanivZalach/IceGraph) - Read-only Apache Iceberg debugger that shows table metadata, snapshots, manifests, and data and delete files as an interactive graph. It can read tables through a DuckDB server over the Quack protocol, as well as through Spark Connect or PyIceberg.
+- [Corbase](https://github.com/apogex/corbase) - Local-first desktop app for Apple Health recovery, sleep, and endurance analytics powered by an embedded DuckDB database (macOS and Linux).
 
 #### Free (Proprietary / Source-Available)
 
@@ -195,6 +197,7 @@ DuckDB 2.0.0 was released on 2026-10-21: see the [announcement blog post](https:
 - [stripe-to-aws-s3-iceberg](https://github.com/InflexTrace/stripe-to-aws-s3-iceberg) - Syncs Stripe subscriptions into Apache Iceberg tables on Amazon S3 Tables. AWS Lambda functions use DuckDB's `iceberg` extension to upsert with `MERGE INTO`.
 - [Duckpad](https://github.com/hugues31/duckpad) - Self-hosted web app for building data pipelines on a canvas, where each step is a DuckDB SQL query or a Python class working on DuckDB relations. Shows the result of every step, traces a result cell back to the source rows behind it, and versions projects as Git repositories.
 - [DE Arsenal](https://github.com/KooEric/de-arsenal) - YAML data pipelines on one machine that ingest files, APIs and databases into Parquet and transform them with DuckDB. (Apache-2.0)
+- [PhotonData](https://github.com/photon-research/photondata) - Python toolkit for collecting and normalizing historical market data. Stores bars in local Parquet files and uses DuckDB to query the store and check data coverage.
 
 #### Free (Proprietary / Source-Available)
 
@@ -286,6 +289,10 @@ DuckDB 2.0.0 was released on 2026-10-21: see the [announcement blog post](https:
 - [Fanout](https://github.com/labstack/fanout) - Self-hosted OpenTelemetry backend that stores traces, logs and metrics as Parquet and queries them with embedded DuckDB. Runs as a single binary.
 
 ### Data Quality & Governance
+
+#### Commercial
+
+- [CAT by justcat.it](https://justcat.it) - Data quality toolkit for data teams: shared tests for databases, BI models and files, run from a desktop app, the command line or a pipeline. Tests DuckDB databases, and loads Excel and CSV files into in-memory DuckDB so their tests are written in DuckDB SQL. ([plans](https://docs.justcat.it/compare-plans/))
 
 #### Free & Open Source
 
@@ -467,6 +474,7 @@ DuckDB 2.0.0 was released on 2026-10-21: see the [announcement blog post](https:
 - [Datapuddle](https://datapuddle.app) - Paid native macOS app (Apple silicon) with DuckDB built in. Opens Parquet, CSV, JSON, `.duckdb` and spatial files (GeoJSON, GeoPackage, Shapefile, FlatGeobuf) and queries them in place, with column profiles in each header, `EXPLAIN ANALYZE` plans as a tree or waterfall, and Postgres, SQLite, MotherDuck and S3 connections.
 - [Gadwal](https://gadwal.dev/) - Native macOS SQL client that opens DuckDB databases and queries local Parquet files as DuckDB views. Commercial with a free tier.
 - [omni-sql](https://github.com/cccadet/omni-sql) - Desktop SQL IDE that imports query results from PostgreSQL, MySQL, SQL Server, Oracle and MongoDB into embedded DuckDB and joins them with local CSV and Parquet files. MIT.
+- [VisiData](https://github.com/saulpw/visidata) - Terminal spreadsheet multitool for exploring and arranging data, with a native DuckDB loader.
 - [Tabletist](https://github.com/igor-alexandrov/tabletist) - Free, open-source (MIT) native desktop database client written in Rust, for Linux, macOS and Windows. Opens DuckDB database files and CSV, Parquet, JSON and Excel files as tables through DuckDB, and can join them with live PostgreSQL, MySQL and SQLite tables.
 
 ## Projects Powered by DuckDB
