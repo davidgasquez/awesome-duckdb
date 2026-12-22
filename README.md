@@ -120,7 +120,7 @@ DuckDB 2.0.0 was released on 2026-10-21: see the [announcement blog post](https:
 - [Basedash](https://www.basedash.com) - AI-native business intelligence platform that turns plain-English questions into SQL, charts and dashboards. Its managed warehouse runs on DuckDB, and MotherDuck can be connected as a data source. ([pricing](https://www.basedash.com/pricing))
 - [reeqee](https://reeqee.de) - Ask questions about Excel, CSV and XRechnung files in German and see the SQL behind each result, executed in the browser with DuckDB-Wasm.
 - [ATX AnalyticsTable](https://atxinstitute.com/products/analyticstable) - Interactive data table and dashboard tool powered by DuckDB for fast local SQL analytics and AI assistant-guided exploration. ([pricing](https://atxinstitute.com/products/analyticstable/pricing))
-- [Databrain](https://www.usedatabrain.com/) - Embedded dashboards for SaaS applications. Uses DuckDB to query CSV files and Amazon S3 data. ([pricing](https://www.usedatabrain.com/pricing))
+- [Databrain](https://www.usedatabrain.com/) - Governed AI analytics on a semantic model, with Bryn (an AI agent that answers in plain English and shows the SQL it ran), an MCP server for Claude Code, Cursor and other agents, and white-labeled embedded dashboards. Uses DuckDB to query CSV files and Amazon S3 data. ([pricing](https://www.usedatabrain.com/pricing))
 
 #### Open Core (Free & Open Source + Optional Paid/Hosted Tier)
 
