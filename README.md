@@ -163,6 +163,7 @@ DuckDB 2.0.0 was released on 2026-10-21: see the [announcement blog post](https:
 - [Sive Desktop](https://github.com/antvis/Sive) - Desktop app that uses DuckDB to join data from files and databases locally. Users can ask questions in natural language, inspect the generated SQL, and visualize the results.
 - [IceGraph](https://github.com/YanivZalach/IceGraph) - Read-only Apache Iceberg debugger that shows table metadata, snapshots, manifests, and data and delete files as an interactive graph. It can read tables through a DuckDB server over the Quack protocol, as well as through Spark Connect or PyIceberg.
 - [Corbase](https://github.com/apogex/corbase) - Local-first desktop app for Apple Health recovery, sleep, and endurance analytics powered by an embedded DuckDB database (macOS and Linux).
+- [Alephgrid](https://github.com/alephgrid/alephgrid) - Self-hosted spreadsheet that keeps each workbook in one DuckDB file, so the grid can scroll, filter and summarize tens of millions of rows. Reads CSV, Parquet, Arrow, JSON and XLSX files, runs SQL, and has an MCP server for AI agents.
 
 #### Free (Proprietary / Source-Available)
 
