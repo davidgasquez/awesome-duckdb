@@ -542,6 +542,7 @@ DuckDB 2.0.0 was released on 2026-10-21: see the [announcement blog post](https:
 - [semlayer](https://github.com/semlayer-dev/semlayer) - Infers a semantic layer (join keys, measures, required filters) from a DuckDB file with `semlayer infer duckdb:<file>` and serves it to AI agents over MCP. Also reads Snowflake, BigQuery and PostgreSQL.
 - [Infino](https://github.com/infino-ai/infino) - Embedded BM25, vector and SQL search library that stores each table as standard Parquet with the search index inside the file, so DuckDB can query the same files with `read_parquet` and no export step ([guide](https://infino.ai/docs/guides/parquet-interop)). (Apache-2.0)
 - [DOSI](https://dosi.datus.ai/) - Compiles metric queries from Apache Ossie models to SQL and runs them locally against DuckDB files through a CLI or MCP server. (proprietary)
+- [InternetData](https://docs.internetdata.io/integrations/duckdb?utm_source=awesome-duckdb&utm_medium=referral&utm_campaign=listing) - IP address databases in MMDB, with a guide to adding the country, network, and Tor and relay flags to a table of addresses in DuckDB SQL. A free API key downloads them.
 
 ## Client-Server Setups
 
