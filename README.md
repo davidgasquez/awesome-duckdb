@@ -501,6 +501,7 @@ DuckDB 2.0.0 was released on 2026-10-21: see the [announcement blog post](https:
 - [Qiita-MIINT](https://the-miint.github.io/qiita/) - Qiita is a scalable, multi-omic platform for managing, processing, and analyzing microbiome data, built entirely around DuckDB and the MIINT extension.
 - [OpenMat Live](https://openmatlive.com/) - Offline-first US high school folkstyle wrestling tournament platform that publishes deterministic DuckDB snapshots and queries live brackets and standings in the browser with DuckDB-Wasm and OPFS.
 - [trove](https://github.com/cbetz/trove) - Public-domain U.S. healthcare filings (CMS HCRIS Medicare Cost Reports, IRS Form 990 Schedule H, and FDA novel drug approvals) published as HTTPS Parquet tables queryable with DuckDB, plus companion Claude Code skills.
+- [EDGAR-Delta](https://github.com/samsbench/edgar-delta) - Public-domain SEC Form 8-K (Item 1.05 cyber incidents, Item 1.01 + Exhibit 10.1 contracts, Item 4.02 restatements) and Schedule 13D filings published as HTTPS Zstd Parquet tables queryable with DuckDB, plus a companion Remote MCP server.
 
 ## Integrations
 
