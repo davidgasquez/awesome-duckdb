@@ -197,6 +197,7 @@ DuckDB 2.0.0 was released on 2026-10-21: see the [announcement blog post](https:
 - [Duckpad](https://github.com/hugues31/duckpad) - Self-hosted web app for building data pipelines on a canvas, where each step is a DuckDB SQL query or a Python class working on DuckDB relations. Shows the result of every step, traces a result cell back to the source rows behind it, and versions projects as Git repositories.
 - [DE Arsenal](https://github.com/KooEric/de-arsenal) - YAML data pipelines on one machine that ingest files, APIs and databases into Parquet and transform them with DuckDB. (Apache-2.0)
 - [PhotonData](https://github.com/photon-research/photondata) - Python toolkit for collecting and normalizing historical market data. Stores bars in local Parquet files and uses DuckDB to query the store and check data coverage.
+- [polygon-flatfiles](https://github.com/gvdb-dev/polygon-flatfiles) - Python tool that converts Polygon.io (Massive) flat files into daily Parquet files. Stock trades and quotes are converted with DuckDB; options trades with PyArrow. (Apache-2.0)
 
 #### Free (Proprietary / Source-Available)
 
