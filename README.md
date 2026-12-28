@@ -509,6 +509,7 @@ DuckDB 2.0.0 was released on 2026-10-21: see the [announcement blog post](https:
 - [OpenMat Live](https://openmatlive.com/) - Offline-first US high school folkstyle wrestling tournament platform that publishes deterministic DuckDB snapshots and queries live brackets and standings in the browser with DuckDB-Wasm and OPFS.
 - [trove](https://github.com/cbetz/trove) - Public-domain U.S. healthcare filings (CMS HCRIS Medicare Cost Reports, IRS Form 990 Schedule H, and FDA novel drug approvals) published as HTTPS Parquet tables queryable with DuckDB, plus companion Claude Code skills.
 - [AHEADDB](https://github.com/nazeeh111/AHEADDB) - Predicts future outcomes from PostgreSQL data and uses DuckDB to generate sample datasets and explore how predictions are made locally.
+- [Dubai SQL Explorer](https://github.com/taza-ae/dubai-sql-explorer) - Browser SQL workbench over 80 open tables about Dubai, running on DuckDB-WASM, with 17 ready questions to start from.
 
 ## Integrations
 
