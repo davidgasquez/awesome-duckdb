@@ -116,7 +116,6 @@ DuckDB 2.0.0 was released on 2026-10-21: see the [announcement blog post](https:
 
 #### Commercial
 
-- [Definite](https://www.definite.app/) - Definite pulls all your data into a single place for analytics and dashboards. No engineering or SQL required. Get a managed data warehouse (DuckDB), ELT, data modeling / transformations and BI in a single platform. ([pricing](https://www.definite.app/pricing))
 - [Basedash](https://www.basedash.com) - AI-native business intelligence platform that turns plain-English questions into SQL, charts and dashboards. Its managed warehouse runs on DuckDB, and MotherDuck can be connected as a data source. ([pricing](https://www.basedash.com/pricing))
 - [reeqee](https://reeqee.de) - Ask questions about Excel, CSV and XRechnung files in German and see the SQL behind each result, executed in the browser with DuckDB-Wasm.
 - [ATX AnalyticsTable](https://atxinstitute.com/products/analyticstable) - Interactive data table and dashboard tool powered by DuckDB for fast local SQL analytics and AI assistant-guided exploration. ([pricing](https://atxinstitute.com/products/analyticstable/pricing))
@@ -164,6 +163,7 @@ DuckDB 2.0.0 was released on 2026-10-21: see the [announcement blog post](https:
 - [Sive Desktop](https://github.com/antvis/Sive) - Desktop app that uses DuckDB to join data from files and databases locally. Users can ask questions in natural language, inspect the generated SQL, and visualize the results.
 - [IceGraph](https://github.com/YanivZalach/IceGraph) - Read-only Apache Iceberg debugger that shows table metadata, snapshots, manifests, and data and delete files as an interactive graph. It can read tables through a DuckDB server over the Quack protocol, as well as through Spark Connect or PyIceberg.
 - [Corbase](https://github.com/apogex/corbase) - Local-first desktop app for Apple Health recovery, sleep, and endurance analytics powered by an embedded DuckDB database (macOS and Linux).
+- [Alephgrid](https://github.com/alephgrid/alephgrid) - Self-hosted spreadsheet that keeps each workbook in one DuckDB file, so the grid can scroll, filter and summarize tens of millions of rows. Reads CSV, Parquet, Arrow, JSON and XLSX files, runs SQL, and has an MCP server for AI agents.
 
 #### Free (Proprietary / Source-Available)
 
@@ -198,6 +198,7 @@ DuckDB 2.0.0 was released on 2026-10-21: see the [announcement blog post](https:
 - [Duckpad](https://github.com/hugues31/duckpad) - Self-hosted web app for building data pipelines on a canvas, where each step is a DuckDB SQL query or a Python class working on DuckDB relations. Shows the result of every step, traces a result cell back to the source rows behind it, and versions projects as Git repositories.
 - [DE Arsenal](https://github.com/KooEric/de-arsenal) - YAML data pipelines on one machine that ingest files, APIs and databases into Parquet and transform them with DuckDB. (Apache-2.0)
 - [PhotonData](https://github.com/photon-research/photondata) - Python toolkit for collecting and normalizing historical market data. Stores bars in local Parquet files and uses DuckDB to query the store and check data coverage.
+- [polygon-flatfiles](https://github.com/gvdb-dev/polygon-flatfiles) - Python tool that converts Polygon.io (Massive) flat files into daily Parquet files. Stock trades and quotes are converted with DuckDB; options trades with PyArrow. (Apache-2.0)
 
 #### Free (Proprietary / Source-Available)
 
@@ -250,6 +251,7 @@ DuckDB 2.0.0 was released on 2026-10-21: see the [announcement blog post](https:
 - [sqrail](https://github.com/yhay81/sqrail) - Single-binary C++20 CLI around embedded DuckDB that runs one read-only SQL query over explicitly bound CSV, TSV, JSON, JSONL, and Parquet files with resource limits, streaming JSONL or atomic file output, and a 195-word contract for coding agents. MIT.
 - [fons](https://github.com/KooEric/fons) - Single Go binary with DuckDB embedded that registers files and databases as sources and joins them in one SQL query, with a read-only MCP server for AI agents. (Apache-2.0)
 - [allratestoday-dlt](https://github.com/AllRates-Today/allratestoday-dlt) - dlt pipeline that loads official central bank tables and market exchange rates from the AllRatesToday API into a DuckDB file. Requires an API key. (MIT)
+- [pseudogate](https://github.com/zichengalexzhao/pseudogate) - MCP server that sits between an AI agent and DuckDB (also Postgres and BigQuery): opens a DuckDB file read-only, allows one read-only SELECT at a time and returns personal columns as stable tokens computed in the database. (Apache-2.0)
 
 ### Product, Web & Application Analytics
 
@@ -287,6 +289,7 @@ DuckDB 2.0.0 was released on 2026-10-21: see the [announcement blog post](https:
 
 - [Sloggo](https://github.com/phare/sloggo) - Minimal RFC 5424 syslog collector and viewer based on DuckDB. Runs as a single, resource-friendly process.
 - [Fanout](https://github.com/labstack/fanout) - Self-hosted OpenTelemetry backend that stores traces, logs and metrics as Parquet and queries them with embedded DuckDB. Runs as a single binary.
+- [sigmaduck](https://github.com/amandykovxd/sigmaduck) - Compiles Sigma detection rules to DuckDB SQL and runs them over JSONL and Parquet log files for batch threat hunting.
 
 ### Data Quality & Governance
 
@@ -316,6 +319,7 @@ DuckDB 2.0.0 was released on 2026-10-21: see the [announcement blog post](https:
 - [Huey](https://github.com/rpbouman/huey) - Blazing-fast & intuitive pivot tables on Parquet, CSV, JSON files and DuckDB tables in the browser based on DuckDB-Wasm. open-source (MIT). Zero install!
 - [Parquet Explorer](https://marketplace.visualstudio.com/items?itemName=AdamViola.parquet-explorer) - Visual Studio Code extension for exploring Parquet files with SQL, powered by DuckDB.
 - [Folio](https://github.com/jakubro/folio) - Serves a folder of markdown and data files as browser pages, using DuckDB to open CSV, JSON Lines, Parquet and DuckDB files as sortable tables and to run SQL written in the documents. GPL-3.0.
+- [Bamboo](https://github.com/OldPanda/bamboo) - Desktop viewer for local Parquet, CSV and TSV files and Parquet on Amazon S3 and Cloudflare R2, with read-only DuckDB SQL, column profiling and pivot tables.
 
 ### Notebooks & Embedded Engines
 
@@ -396,6 +400,7 @@ DuckDB 2.0.0 was released on 2026-10-21: see the [announcement blog post](https:
 - [SQLProvider](https://github.com/fsprojects/SQLProvider) - F# type provider for SQL databases with a DuckDB provider (SQLProvider.DuckDb): typed LINQ queries and CRUD over the database schema.
 - [AVA](https://github.com/antvis/AVA) - A TypeScript framework for AI data analysis with DuckDB queries across files and databases, reusable metric definitions, and interactive reports that include the executed SQL and results.
 - [AlphaKiln](https://github.com/GSX-Eis/alphakiln) - A Python quantitative factor research harness that keeps validated market bars and evaluation results in local DuckDB databases and reads Parquet factor values through DuckDB views, with a CLI and a stdio MCP server.
+- [Kiseri](https://github.com/riipandi/kiseri) - A SQL query builder for Rust with a DuckDB dialect and driver, compiling method chains into SQL with bound parameters.
 
 ## DuckDB Clients and UIs
 
@@ -405,7 +410,6 @@ DuckDB 2.0.0 was released on 2026-10-21: see the [announcement blog post](https:
 - [SQL Workbench](https://sql-workbench.com) - DuckDB-Wasm based SQL Workbench for running queries on local or remote data, being able to show data as tables or visually as graphs, and sharing queries via URLs.
 - [DuckDB Terminal](https://terminal.sql-workbench.com/) - Online DuckDB shell powered by DuckDB WASM and Ghostty.
 - [SQL Workbench Embedded](https://embedded.sql-workbench.com) - A lightweight JavaScript library that turns SQL code blocks into interactive, browser-based database environments. Powered by DuckDB WASM.
-- [Sekuel Playground](https://sekuel.com/playground/) - Query your local Parquet, CSV, JSON. Your data will not be sent out of the device you are using.
 - [Codapi](https://codapi.org/duckdb/) - Embed executable code snippets directly into your product documentation, online course or blog post.
 - [QuackDB](https://github.com/mattf96s/QuackDB) - Open-source in-browser DuckDB SQL playground and editor.
 - [Sidequery](https://sidequery.ai) - Sidequery is a privacy-preserving DuckDB-powered query editor & data exploration tool for local & remote data.
@@ -421,13 +425,15 @@ DuckDB 2.0.0 was released on 2026-10-21: see the [announcement blog post](https:
 - [Bedevere](https://bedeverewise.app) - Tabular data visualizer and DuckDB SQL editor on DuckDB-Wasm: open CSV/Parquet/JSON/Arrow locally, chart results with a grammar-of-graphics `VISUALIZE` syntax, and embed it anywhere via npm component or a one-line iframe.
 - [Telemetry SQL Playground](https://telemetry.sh/sql/playground) - Browser-based, read-only SQL playground powered by DuckDB-Wasm, with synthetic structured-event datasets.
 - [ExploreMyData](https://exploremydata.com) - Browser-based data explorer on DuckDB-Wasm: open CSV, Excel, JSON, Parquet, Arrow, Avro, SQLite and DuckDB files up to 1GB, chain filter/join/pivot/aggregate steps that each emit DuckDB SQL, write SQL directly, chart, and export. Files never leave the device.
-- [DBConvert Parquet Viewer](https://streams.dbconvert.com/parquet-viewer) - Browser-based Parquet viewer on DuckDB-Wasm. Reads the schema, row groups, compression codecs and column statistics, runs read-only SQL over the file and exports results as CSV. A [JSONL/NDJSON viewer](https://streams.dbconvert.com/jsonl-viewer) uses the same engine. Files are opened through a browser file handle and are not uploaded.
+- [DBConvert Parquet Viewer](https://streams.dbconvert.com/parquet-viewer) - Browser-based Parquet viewer on DuckDB-Wasm. Reads the schema, row groups, compression codecs and column statistics, runs read-only SQL over the file and exports results as CSV. [Avro](https://streams.dbconvert.com/avro-viewer) and [JSONL/NDJSON](https://streams.dbconvert.com/jsonl-viewer) viewers use the same engine. Files are opened through a browser file handle and are not uploaded.
 - [Parquetly](https://www.parquetly.com) - Browser-based Parquet viewer on DuckDB-Wasm. Shows the schema, row groups and column chunk statistics, runs SQL over the file, and exports to CSV or JSON. Files are read locally and are not uploaded.
 - [NoDOM](https://github.com/osullivj/nodom) - Open-source C++ framework for browser apps that uses DuckDB-Wasm to run SQL for its chart and table widgets.
 - [Blinkql](https://blinkql.karthik.nz) - Open-source SQL workbench on DuckDB-Wasm for CSV, TSV, Excel, Parquet, JSON, DuckDB and SQLite files, running fully in the browser.
 - [DevTransform CSV SQL Studio](https://devtransform.pages.dev/convert/large-csv-sql-studio/) - Browser-based DuckDB-Wasm workbench for querying local CSV, Excel (.xlsx), TSV, and Parquet files with zero server uploads.
 - [ParquetView](https://www.parquetview.com/) - Browser-based viewer for Parquet, CSV and JSON files on DuckDB-Wasm. Profiles every column on open, runs SQL, reads remote files with range requests, and exports to CSV, Excel or Parquet. Local files are not uploaded.
 - [conv.earth](https://conv.earth/sql) - Browser-based spatial SQL on GIS files (Shapefile, GeoJSON, KML, GeoPackage) using DuckDB-Wasm and the spatial extension, alongside a GDAL-based format converter. Files are processed locally.
+- [AutoMKS Data](https://data.automks.com) - Query Excel, CSV, Parquet and JSON files with SQL, or paste an Excel formula and get the DuckDB SQL for it.
+- [Parqueter](https://parqueter.com/) - Parquet file viewer and validator that uses DuckDB-Wasm to inspect schemas, check row groups for read errors, and export filtered rows to CSV, Excel, or JSON in the browser.
 
 ## SQL Clients and IDE that Support DuckDB
 
@@ -475,6 +481,8 @@ DuckDB 2.0.0 was released on 2026-10-21: see the [announcement blog post](https:
 - [omni-sql](https://github.com/cccadet/omni-sql) - Desktop SQL IDE that imports query results from PostgreSQL, MySQL, SQL Server, Oracle and MongoDB into embedded DuckDB and joins them with local CSV and Parquet files. MIT.
 - [VisiData](https://github.com/saulpw/visidata) - Terminal spreadsheet multitool for exploring and arranging data, with a native DuckDB loader.
 - [Tabletist](https://github.com/igor-alexandrov/tabletist) - Free, open-source (MIT) native desktop database client written in Rust, for Linux, macOS and Windows. Opens DuckDB database files and CSV, Parquet, JSON and Excel files as tables through DuckDB, and can join them with live PostgreSQL, MySQL and SQLite tables.
+- [Querithm](https://github.com/dev-taosif-net/querithm) - Free, open-source (GPL-3.0) desktop SQL IDE for Windows, macOS and Linux. Opens DuckDB files, read-only until you allow writes, and in-memory databases, with autocomplete, row editing, file import, and estimated and `EXPLAIN ANALYZE` query plans. Also connects to SQL Server, PostgreSQL, MySQL, Oracle, ClickHouse, SQLite and others.
+- [DataPup](https://github.com/DataPupOrg/DataPup) - Free, open-source (MIT) desktop database client for macOS, Windows and Linux that opens DuckDB files alongside SQLite, PostgreSQL, MySQL, MariaDB and ClickHouse, with a SQL editor, row editing and an optional AI assistant that uses your own API key.
 
 ## Projects Powered by DuckDB
 
@@ -498,10 +506,12 @@ DuckDB 2.0.0 was released on 2026-10-21: see the [announcement blog post](https:
 - [PH Catalog](https://github.com/sarthakagrawal927/ph-catalog) - Resumable local Product Hunt catalogue and analytics pipeline that normalizes records into DuckDB and exports verified Parquet snapshots.
 - [AskCSV](https://github.com/Sahilll15/askcsv) - Ask questions about a CSV in plain English. The file is loaded into DuckDB-WASM in the browser, a model writes a read-only DuckDB query from the schema alone, and failed queries are repaired automatically.
 - [GitHub Repo Analytics](https://github.com/exmergo/github-repo-analytics) - GitHub Actions template that collects a repository's traffic, stars, downloads, and issue/PR activity into a DuckDB file, modeled with dbt and MetricFlow, keeping traffic history beyond GitHub's 14-day limit.
-- [Dublin bikes + weather pipeline](https://malavnaik.com/projects/dublin-bikes-pipeline/) - Example pipeline that loads Dublinbikes station snapshots and Met Éireann weather into DuckDB, models them with dbt into a tested star schema, and publishes the marts as Parquet with an in-browser DuckDB-WASM query console.
+- [Dublin bikes + weather pipeline](https://github.com/malavnaik99/dublin-data-pipeline) - Example pipeline that loads Dublinbikes station snapshots and Met Éireann weather into DuckDB, models them with dbt into a tested star schema, and publishes the marts as Parquet with an in-browser DuckDB-WASM query console.
 - [Qiita-MIINT](https://the-miint.github.io/qiita/) - Qiita is a scalable, multi-omic platform for managing, processing, and analyzing microbiome data, built entirely around DuckDB and the MIINT extension.
 - [OpenMat Live](https://openmatlive.com/) - Offline-first US high school folkstyle wrestling tournament platform that publishes deterministic DuckDB snapshots and queries live brackets and standings in the browser with DuckDB-Wasm and OPFS.
 - [trove](https://github.com/cbetz/trove) - Public-domain U.S. healthcare filings (CMS HCRIS Medicare Cost Reports, IRS Form 990 Schedule H, and FDA novel drug approvals) published as HTTPS Parquet tables queryable with DuckDB, plus companion Claude Code skills.
+- [AHEADDB](https://github.com/nazeeh111/AHEADDB) - Predicts future outcomes from PostgreSQL data and uses DuckDB to generate sample datasets and explore how predictions are made locally.
+- [Dubai SQL Explorer](https://github.com/taza-ae/dubai-sql-explorer) - Browser SQL workbench over 80 open tables about Dubai, running on DuckDB-WASM, with 17 ready questions to start from.
 
 ## Integrations
 
@@ -543,6 +553,7 @@ DuckDB 2.0.0 was released on 2026-10-21: see the [announcement blog post](https:
 - [semlayer](https://github.com/semlayer-dev/semlayer) - Infers a semantic layer (join keys, measures, required filters) from a DuckDB file with `semlayer infer duckdb:<file>` and serves it to AI agents over MCP. Also reads Snowflake, BigQuery and PostgreSQL.
 - [Infino](https://github.com/infino-ai/infino) - Embedded BM25, vector and SQL search library that stores each table as standard Parquet with the search index inside the file, so DuckDB can query the same files with `read_parquet` and no export step ([guide](https://infino.ai/docs/guides/parquet-interop)). (Apache-2.0)
 - [DOSI](https://dosi.datus.ai/) - Compiles metric queries from Apache Ossie models to SQL and runs them locally against DuckDB files through a CLI or MCP server. (proprietary)
+- [OLake Go](https://olake.io/docs/integrations/duckdb/) - Open-source EL (Extract-Load) platform that writes Apache Iceberg tables or Parquet files to object storage. DuckDB queries the Iceberg tables it writes by attaching the Iceberg REST catalog with the `iceberg` extension.
 
 ## Client-Server Setups
 
@@ -655,7 +666,6 @@ Community-contributed DuckDB extensions, which can be installed via `INSTALL ⟨
 - [`shellfs`](https://query.farm/products/extensions/shellfs/) - Allows shell commands to be used for input and output.
 - [`stats_duck`](https://github.com/KoliStat/the-stats-duck) - Statistics for tabular and clinical data: descriptive tables (`table_one`), linear models with robust/clustered standard errors, meta-analysis, bootstrap, and a grammar-of-graphics `VISUALIZE` clause that turns queries into Vega-Lite charts.
 - [`stochastic`](https://query.farm/products/extensions/stochastic/) - Probability distributions, random sampling and statistical functions.
-- [`tensorust`](https://duckdb.org/community_extensions/extensions/tensorust) - Table functions over the Tensorust Data API: private credit (BDC) loan marks and lender disagreements, federal awards that pay banned-list vendors, and a catalog of 145 public-records datasets, with free previews without a key.
 - [`tera`](https://query.farm/products/extensions/tera/) - Renders Tera templates from SQL.
 - [`textplot`](https://query.farm/products/extensions/textplot/) - Renders text-based bars, sparklines and density plots in query results.
 - [`tributary`](https://query.farm/products/extensions/tributary/) - Queries Apache Kafka topics from DuckDB SQL.
@@ -701,6 +711,7 @@ Community-contributed DuckDB extensions, which can be installed via `INSTALL ⟨
 - [SQL Dojo](https://sqldojo.dev/) - Interactive SQL practice site that runs DuckDB-WASM in the browser, with exercises on real datasets from the first SELECT to window functions; first belt free.
 - [Checking date coverage in Azure bills with DuckDB](https://github.com/bgwinanature/azure-bill-check/blob/5d1a29d343c6427582a05d633a22fa2ba4a51983/COVERAGE.md) - Use a left join, distinct dates and filtered aggregates to distinguish missing usage from a recorded zero, first in memory and then on a public CSV.
 - [Keep Access export identifiers and empty notes intact in DuckDB](https://github.com/israeldi/flamingo-api-examples/blob/main/access-export-formats/duckdb.md) - A reproducible CSV import comparing DuckDB’s defaults with explicit text identifiers, fixed decimals, and quoted empty fields.
+- [Keeping missing quotes with UNPIVOT in DuckDB](https://docs.feel.cash/developers-and-integrators/unpivot-missing-quotes) - Compare DuckDB’s simplified `UNPIVOT` with `UNPIVOT INCLUDE NULLS` to count missing prices and check the result against Polars.
 
 ## Media
 
@@ -741,7 +752,6 @@ Community-contributed DuckDB extensions, which can be installed via `INSTALL ⟨
 
 ### Blog Posts
 
-- [Duck Takes Flight: Streaming Data in DuckDB](https://www.definite.app/blog/duck-takes-flight) - Adding concurrent read/write to DuckDB with Arrow Flight.
 - [Modern Data Stack in a Box](https://duckdb.org/2022/10/12/modern-data-stack-in-a-box.html) -  Fast, free, and open-source Modern Data Stack deployed on a laptop using the combination of DuckDB, Meltano, dbt, and Apache Superset.
 - [How to use DuckDB, Motherduck and Kestra for ETL](https://motherduck.com/blog/motherduck-kestra-etl-pipelines/) - How DuckDB can transform data, mask sensitive PII information, detect anomalies in event-driven workflows, and streamline reporting use cases.
 - [DuckDB vs. MotherDuck — how do they compare](https://kestra.io/blogs/2023-07-28-duckdb-vs-motherduck) - What are the key differences between them, and when to choose each of these options.
