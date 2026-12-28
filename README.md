@@ -249,6 +249,7 @@ DuckDB 2.0.0 was released on 2026-10-21: see the [announcement blog post](https:
 - [sqrail](https://github.com/yhay81/sqrail) - Single-binary C++20 CLI around embedded DuckDB that runs one read-only SQL query over explicitly bound CSV, TSV, JSON, JSONL, and Parquet files with resource limits, streaming JSONL or atomic file output, and a 195-word contract for coding agents. MIT.
 - [fons](https://github.com/KooEric/fons) - Single Go binary with DuckDB embedded that registers files and databases as sources and joins them in one SQL query, with a read-only MCP server for AI agents. (Apache-2.0)
 - [allratestoday-dlt](https://github.com/AllRates-Today/allratestoday-dlt) - dlt pipeline that loads official central bank tables and market exchange rates from the AllRatesToday API into a DuckDB file. Requires an API key. (MIT)
+- [pseudogate](https://github.com/zichengalexzhao/pseudogate) - MCP server that sits between an AI agent and DuckDB (also Postgres and BigQuery): opens a DuckDB file read-only, allows one read-only SELECT at a time and returns personal columns as stable tokens computed in the database. (Apache-2.0)
 
 ### Product, Web & Application Analytics
 
