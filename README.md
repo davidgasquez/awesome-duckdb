@@ -554,6 +554,7 @@ DuckDB 2.0.0 was released on 2026-10-21: see the [announcement blog post](https:
 - [Infino](https://github.com/infino-ai/infino) - Embedded BM25, vector and SQL search library that stores each table as standard Parquet with the search index inside the file, so DuckDB can query the same files with `read_parquet` and no export step ([guide](https://infino.ai/docs/guides/parquet-interop)). (Apache-2.0)
 - [DOSI](https://dosi.datus.ai/) - Compiles metric queries from Apache Ossie models to SQL and runs them locally against DuckDB files through a CLI or MCP server. (proprietary)
 - [OLake Go](https://olake.io/docs/integrations/duckdb/) - Open-source EL (Extract-Load) platform that writes Apache Iceberg tables or Parquet files to object storage. DuckDB queries the Iceberg tables it writes by attaching the Iceberg REST catalog with the `iceberg` extension.
+- [InternetData](https://docs.internetdata.io/integrations/duckdb) - IP address databases in MMDB, with a guide to adding the country, network, and Tor and relay flags to a table of addresses in DuckDB SQL. A free API key downloads them.
 
 ## Client-Server Setups
 
