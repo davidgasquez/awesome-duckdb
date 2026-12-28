@@ -481,6 +481,7 @@ DuckDB 2.0.0 was released on 2026-10-21: see the [announcement blog post](https:
 - [VisiData](https://github.com/saulpw/visidata) - Terminal spreadsheet multitool for exploring and arranging data, with a native DuckDB loader.
 - [Tabletist](https://github.com/igor-alexandrov/tabletist) - Free, open-source (MIT) native desktop database client written in Rust, for Linux, macOS and Windows. Opens DuckDB database files and CSV, Parquet, JSON and Excel files as tables through DuckDB, and can join them with live PostgreSQL, MySQL and SQLite tables.
 - [Querithm](https://github.com/dev-taosif-net/querithm) - Free, open-source (GPL-3.0) desktop SQL IDE for Windows, macOS and Linux. Opens DuckDB files, read-only until you allow writes, and in-memory databases, with autocomplete, row editing, file import, and estimated and `EXPLAIN ANALYZE` query plans. Also connects to SQL Server, PostgreSQL, MySQL, Oracle, ClickHouse, SQLite and others.
+- [DataPup](https://github.com/DataPupOrg/DataPup) - Free, open-source (MIT) desktop database client for macOS, Windows and Linux that opens DuckDB files alongside SQLite, PostgreSQL, MySQL, MariaDB and ClickHouse, with a SQL editor, row editing and an optional AI assistant that uses your own API key.
 
 ## Projects Powered by DuckDB
 
