@@ -109,7 +109,7 @@ DuckDB 2.0.0 was released on 2026-10-21: see the [announcement blog post](https:
 - [PHP (native extension)](https://github.com/martin-juul/php-duckdb) - Native PHP extension for DuckDB with a typed API, streaming results, and asynchronous queries.
 - [PHP (Quack Remote Protocol)](https://github.com/thomas-0816/duckdb-quack-protocol-php)
 - [Zig](https://github.com/guanchzhou/zig-duckdb) - Zig 0.17+ bindings for DuckDB 2.0+ with zero-copy columnar vectors, typed struct projection, a DataChunk appender, and SQL sandboxing.
-- [React Native (Zugvogel)](https://github.com/Shreyas-Agarwal/zugvogel) - Runs DuckDB 2.0 inside React Native apps on Android, for SQL on local Parquet, CSV, and JSON files, with streaming results and bulk inserts (beta).
+- [React Native (Zugvogel)](https://github.com/Shreyas-Agarwal/zugvogel) - Runs DuckDB 2.0 inside React Native apps on Android, for SQL on local Parquet, CSV, JSON, and SQLite files, with streaming results and bulk inserts (beta).
 
 ## Tools Powered by DuckDB
 
