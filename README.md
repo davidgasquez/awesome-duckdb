@@ -331,6 +331,7 @@ DuckDB 2.0.0 was released on 2026-10-21: see the [announcement blog post](https:
 
 - [Hex Dataframe SQL](https://learn.hex.tech/docs/explore-data/cells/sql-cells/sql-cells-introduction) - Hex's Dataframe SQL cells are powered by DuckDB. ([pricing](https://hex.tech/pricing))
 - [Mode](https://mode.com/blog/how-we-switched-in-memory-data-engine-to-duck-db-to-boost-visual-data-exploration-speed/) - Mode uses DuckDB for their in-memory data engine. ([pricing](https://mode.com/compare-plans))
+- [ATX Notebook](https://atxinstitute.com/products/atx-notebook) - SQL and Python notebook with DuckDB built in, where cells run in dependency order and results pass between SQL and pandas DataFrames. Build apps, dashboards, knowledge bases and use AI to design full notebook. ([pricing]free edition available, no published license)
 
 ### SQL Tooling & Language Engines
 
