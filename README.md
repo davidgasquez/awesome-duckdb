@@ -304,6 +304,7 @@ DuckDB 2.0.0 was released on 2026-10-21: see the [announcement blog post](https:
 - [Data Contract CLI](https://cli.datacontract.com) - Command-line tool to test data against data contracts in the Open Data Contract Standard (ODCS). Converts from and to formats such as SQL DDL, dbt, Avro, and JSON Schema. Uses DuckDB to run schema and quality checks on sources such as CSV, Parquet and JSON files (local, S3, GCS, Azure), DuckDB databases, Iceberg tables and Kafka topics. MIT.
 - [sqlwhy](https://github.com/yyzquwu/sqlwhy) - DuckDB CLI that traces missing or duplicated keys through joins and filters and compares saved query results by key. MIT.
 - [DataRanger](https://github.com/akshaysharma1088/dataranger) - Finds data-quality incidents in a DuckDB table or exported files and repairs only those it can prove against the source's control totals. Uses DuckDB as its local engine. MIT.
+- [relational-profiler](https://github.com/generaterealdata/relational-profiler) - Command-line tool and Python library that profiles whole databases: finds the links between tables and reports broken ones, totals that do not add up, duplicates and odd values. Reads CSV, Parquet, DuckDB files, DataFrames and databases such as PostgreSQL, and uses DuckDB as its local engine. Apache-2.0.
 
 #### Free (Proprietary / Source-Available)
 
