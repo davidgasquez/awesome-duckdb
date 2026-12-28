@@ -652,6 +652,7 @@ Community-contributed DuckDB extensions, which can be installed via `INSTALL ⟨
 - [`netquack`](https://github.com/hatamiarash7/duckdb-netquack) - Parsing, extracting, and analyzing domains, URIs, and paths with ease.
 - [`observefs`](https://github.com/dentiny/duckdb-filesystem-observability) - I/O observability for DuckDB filesystems with latency statistics and external file cache access insights.
 - [`onager`](https://github.com/CogitatorTech/onager) - A DuckDB extension for graph data analytics.
+- [`open_data_duck`](https://github.com/nikmarch/open-data-duck) - Queries public datasets by name as if they were local tables, such as `odd.census_popest.v2025.county_totals`. Covers more than 500 sources and 1,000 tables, read directly from the publisher's files and APIs.
 - [`orc`](https://github.com/alitrack/duckdb_orc) - Reads Apache ORC files in pure Rust — all primitives, struct, list, map types and every compression codec (Zlib, Snappy, LZO, LZ4, ZSTD).
 - [`orkidea`](https://github.com/Tnsor-Labs/duckdb-orkidea) - Extension to attach Oracle Database and query, join, and write its tables from DuckDB, running filters, joins, and aggregates in Oracle. Built on a Rust ADBC driver that reads Arrow directly, so it needs no Oracle Instant Client.
 - [`pfc`](https://github.com/ImpossibleForge/pfc-duckdb) - Read block-indexed PFC-compressed JSONL logs with timestamp filtering — 25% smaller than gzip with minimal S3 egress.
