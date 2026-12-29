@@ -253,6 +253,8 @@ DuckDB 2.0.0 was released on 2026-10-21: see the [announcement blog post](https:
 - [allratestoday-dlt](https://github.com/AllRates-Today/allratestoday-dlt) - dlt pipeline that loads official central bank tables and market exchange rates from the AllRatesToday API into a DuckDB file. Requires an API key. (MIT)
 - [pseudogate](https://github.com/zichengalexzhao/pseudogate) - MCP server that sits between an AI agent and DuckDB (also Postgres and BigQuery): opens a DuckDB file read-only, allows one read-only SELECT at a time and returns personal columns as stable tokens computed in the database. (Apache-2.0)
 
+- [sql-safety-and-tuning](https://github.com/gustavolima007/sql-safety-and-tuning) - Agent skill for safe SQL writes and tuning that proves the same result; uses DuckDB in its public benchmarks.
+
 ### Product, Web & Application Analytics
 
 #### Open Core (Free & Open Source + Optional Paid/Hosted Tier)
