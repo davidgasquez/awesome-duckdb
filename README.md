@@ -304,6 +304,7 @@ DuckDB 2.0.0 was released on 2026-10-21: see the [announcement blog post](https:
 - [Data Contract CLI](https://cli.datacontract.com) - Command-line tool to test data against data contracts in the Open Data Contract Standard (ODCS). Converts from and to formats such as SQL DDL, dbt, Avro, and JSON Schema. Uses DuckDB to run schema and quality checks on sources such as CSV, Parquet and JSON files (local, S3, GCS, Azure), DuckDB databases, Iceberg tables and Kafka topics. MIT.
 - [sqlwhy](https://github.com/yyzquwu/sqlwhy) - DuckDB CLI that traces missing or duplicated keys through joins and filters and compares saved query results by key. MIT.
 - [DataRanger](https://github.com/akshaysharma1088/dataranger) - Finds data-quality incidents in a DuckDB table or exported files and repairs only those it can prove against the source's control totals. Uses DuckDB as its local engine. MIT.
+- [Conversion Delay Audit](https://github.com/M0n4GPT/conversion-delay-audit) - Uses DuckDB SQL to count clicks with conversion labels received by days 1, 7, 14 and 30 for a fixed cohort in a local CSV. MIT.
 
 #### Free (Proprietary / Source-Available)
 
