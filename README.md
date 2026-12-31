@@ -7,6 +7,8 @@
 
 DuckDB 2.0.0 was released on 2026-10-21: see the [announcement blog post](https://duckdb.org/2026/10/21/announcing-duckdb-200).
 
+You can also [search this list's GitHub repositories](https://browseawesome.com/lists/awesome-duckdb/) and filter them by language or last update.
+
 <!-- omit in toc -->
 ## Contents
 
