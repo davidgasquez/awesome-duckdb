@@ -555,7 +555,7 @@ DuckDB 2.0.0 was released on 2026-10-21: see the [announcement blog post](https:
 - [DOSI](https://dosi.datus.ai/) - Compiles metric queries from Apache Ossie models to SQL and runs them locally against DuckDB files through a CLI or MCP server. (proprietary)
 - [OLake Go](https://olake.io/docs/integrations/duckdb/) - Open-source EL (Extract-Load) platform that writes Apache Iceberg tables or Parquet files to object storage. DuckDB queries the Iceberg tables it writes by attaching the Iceberg REST catalog with the `iceberg` extension.
 - [InternetData](https://docs.internetdata.io/integrations/duckdb) - IP address databases in MMDB, with a guide to adding the country, network, and Tor and relay flags to a table of addresses in DuckDB SQL. A free API key downloads them.
-- [Sumlator Open Datasets](https://github.com/tqpqpqp/sumlator-open-datasets) - CC BY 4.0 Parquet (ZSTD) snapshots of global web infrastructure (Top 100K domain rankings and tech stacks, aggregate web CVE exposure telemetry, 6M DNS/email/TLS CA ecosystems, website categories and ownership clusters, and AI crawler policies) ready for direct `read_parquet` querying in DuckDB without authentication.
+- [Sumlator Open Datasets](https://github.com/sumlator/sumlator-open-datasets) - 44 CC BY 4.0 Parquet (ZSTD) web infrastructure & website ranking datasets (Zenodo DOI `10.5281/zenodo.25889301`) with a zero-setup [DuckDB SQL Cookbook](https://sumlator.github.io/sumlator-duckdb-cookbook/).
 
 ## Client-Server Setups
 
